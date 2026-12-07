@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LayarKit — UI Kit Figma & Desain UI Custom</title>
+  <meta name="description" content="LayarKit menjual UI kit Figma siap pakai dan menerima request desain UI sesuai kebutuhan untuk developer, freelancer, dan startup. Order lewat WhatsApp.">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph (tampilan saat link dibagikan di WhatsApp, Facebook, dll.)
+       Ganti [DOMAIN-ANDA] dengan alamat website Anda, mis. https://layarkit.netlify.app -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LayarKit — UI Kit Figma & Desain UI Custom">
+  <meta property="og:description" content="UI kit Figma siap pakai & request desain UI sesuai kebutuhan. Order lewat WhatsApp 0859-7462-6340.">
+  <meta property="og:image" content="https://[DOMAIN-ANDA]/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://[DOMAIN-ANDA]/">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Langsung ke konten utama</a>
+
+  <!-- ===================== 1. HEADER ===================== -->
+  <header class="site-header" id="atas">
+    <div class="container header-inner">
+      <a class="logo" href="#atas" aria-label="LayarKit, kembali ke atas">
+        <img class="logo-img" src="assets/logo-mark.svg" width="36" height="36" alt="">
+        <span>Layar<span class="logo-kit">Kit</span></span>
+      </a>
+
+      <!-- Tombol hamburger: tersembunyi bila JavaScript mati (menu tetap tampil). -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-utama" hidden>
+        <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path class="bar-1" d="M4 7h16"/><path class="bar-2" d="M4 12h16"/><path class="bar-3" d="M4 17h16"/>
+        </svg>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="site-nav" id="menu-utama" aria-label="Menu utama">
+        <ul>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#katalog">Katalog</a></li>
+          <li><a href="#request">Request UI</a></li>
+          <li><a href="#cara-beli">Cara Beli</a></li>
+          <li><a href="#lisensi">Lisensi</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary btn-header" href="#produk">Lihat Produk</a>
+    </div>
+  </header>
+
+  <main id="konten">
+    <!-- ===================== 2. HERO ===================== -->
+    <section class="hero" aria-labelledby="judul-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+            UI kit Figma &amp; desain custom
+          </p>
+          <h1 id="judul-hero">UI kit <span class="hl">siap pakai</span> untuk developer, freelancer, dan startup</h1>
+          <p class="lead">Desain tampilan aplikasi dalam format Figma yang bisa kamu duplikat, sesuaikan, lalu pakai untuk proyekmu tanpa mulai dari nol. Butuh desain khusus? Kirim request UI sesuai kemauanmu.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#produk">Lihat Produk</a>
+            <a class="btn btn-secondary" href="#request">Request UI Custom</a>
+          </div>
+          <p class="hint">Coba pencet menu di mockup HP — ini demo alur aplikasi ANTRIIN.</p>
+        </div>
+
+        <!-- MOCKUP HP 3D + DEMO INTERAKTIF
+             HP berputar halus mengikuti scroll & kursor (script.js, bagian "3D").
+             Semua tombol di layar HP bisa dipencet. Data di dalamnya hanya contoh tampilan. -->
+        <div class="hero-visual">
+          <div class="stage3d">
+            <div class="phone3d" id="phone3d">
+              <div class="phone-face phone-back" aria-hidden="true"><span class="cam"></span><span class="back-logo">LayarKit</span></div>
+              <div class="phone-side side-r" aria-hidden="true"></div>
+              <div class="phone-side side-l" aria-hidden="true"></div>
+              <div class="phone-side side-t" aria-hidden="true"></div>
+              <div class="phone-side side-b" aria-hidden="true"></div>
+
+              <div class="phone-face phone-front">
+                <div class="phone" role="region" aria-label="Demo interaktif aplikasi ANTRIIN (data contoh)">
+                  <div class="app" id="demo">
+                    <div class="app-status" aria-hidden="true"><span>09.41</span><span>ANTRIIN</span></div>
+
+                    <!-- Layar: Beranda -->
+                    <section class="app-screen" data-screen="beranda" aria-labelledby="d-beranda">
+                      <p class="app-sub">Halo, selamat datang</p>
+                      <h2 class="app-title" id="d-beranda" tabindex="-1">Mau booking apa?</h2>
+                      <div class="app-cats">
+                        <button class="app-cat" type="button" data-go="layanan" data-cat="Barbershop">
+                          <span class="app-cat-ic" aria-hidden="true">✂</span>Barbershop
+                        </button>
+                        <button class="app-cat" type="button" data-go="layanan" data-cat="Salon">
+                          <span class="app-cat-ic" aria-hidden="true">✿</span>Salon
+                        </button>
+                        <button class="app-cat" type="button" data-go="layanan" data-cat="Lapangan">
+                          <span class="app-cat-ic" aria-hidden="true">◎</span>Lapangan
+                        </button>
+                      </div>
+                      <div class="app-banner">
+                        <strong>Tanpa antre di tempat</strong>
+                        <span>Pilih jadwal, datang saat giliranmu.</span>
+                      </div>
+                    </section>
+
+                    <!-- Layar: Pilih layanan -->
+                    <section class="app-screen" data-screen="layanan" aria-labelledby="d-layanan" hidden>
+                      <button class="app-back" type="button" data-go="beranda">‹ Kembali</button>
+                      <h2 class="app-title" id="d-layanan" tabindex="-1">Pilih layanan <span data-cat-label></span></h2>
+                      <ul class="app-list" data-services></ul>
+                    </section>
+
+                    <!-- Layar: Pilih jadwal -->
+                    <section class="app-screen" data-screen="jadwal" aria-labelledby="d-jadwal" hidden>
+                      <button class="app-back" type="button" data-go="layanan">‹ Kembali</button>
+                      <h2 class="app-title" id="d-jadwal" tabindex="-1">Pilih jadwal</h2>
+                      <p class="app-sub" data-service-label>Pilih layanan dulu di Beranda.</p>
+                      <div class="app-days" role="group" aria-label="Pilih hari">
+                        <button type="button" class="chip" aria-pressed="true">Sen</button>
+                        <button type="button" class="chip" aria-pressed="false">Sel</button>
+                        <button type="button" class="chip" aria-pressed="false">Rab</button>
+                        <button type="button" class="chip" aria-pressed="false">Kam</button>
+                      </div>
+                      <div class="app-times" role="group" aria-label="Pilih jam">
+                        <button type="button" class="chip" aria-pressed="false">10.00</button>
+                        <button type="button" class="chip" aria-pressed="false">11.00</button>
+                        <button type="button" class="chip" aria-pressed="false">13.00</button>
+                        <button type="button" class="chip" aria-pressed="false">14.00</button>
+                        <button type="button" class="chip" aria-pressed="false">15.00</button>
+                        <button type="button" class="chip" aria-pressed="false">16.00</button>
+                      </div>
+                      <button class="app-cta" type="button" data-book disabled>Pilih jam dulu</button>
+                    </section>
+
+                    <!-- Layar: Antrean -->
+                    <section class="app-screen" data-screen="antrean" aria-labelledby="d-antrean" hidden>
+                      <h2 class="app-title" id="d-antrean" tabindex="-1">Antreanmu</h2>
+                      <div class="app-ticket" data-ticket>
+                        <p class="app-sub">Belum ada booking.</p>
+                        <button class="app-cta" type="button" data-go="beranda">Booking sekarang</button>
+                      </div>
+                    </section>
+
+                    <!-- Layar: Profil -->
+                    <section class="app-screen" data-screen="profil" aria-labelledby="d-profil" hidden>
+                      <h2 class="app-title" id="d-profil" tabindex="-1">Profil</h2>
+                      <div class="app-profile">
+                        <span class="app-avatar" aria-hidden="true">A</span>
+                        <div><strong>Akun contoh</strong><span>pengguna demo</span></div>
+                      </div>
+                      <ul class="app-list">
+                        <li><button type="button" class="app-row" data-go="antrean">Riwayat booking <span aria-hidden="true">›</span></button></li>
+                        <li><button type="button" class="app-row" data-go="beranda">Kategori favorit <span aria-hidden="true">›</span></button></li>
+                      </ul>
+                    </section>
+
+                    <nav class="app-tabs" aria-label="Menu aplikasi demo">
+                      <button type="button" data-go="beranda" aria-current="page"><span aria-hidden="true">⌂</span>Beranda</button>
+                      <button type="button" data-go="jadwal"><span aria-hidden="true">▦</span>Jadwal</button>
+                      <button type="button" data-go="antrean"><span aria-hidden="true">#</span>Antrean</button>
+                      <button type="button" data-go="profil"><span aria-hidden="true">●</span>Profil</button>
+                    </nav>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Kartu kecil yang melayang di depan HP (hiasan 3D) -->
+              <div class="float-card fc-1" aria-hidden="true"><span class="dot"></span>Format Figma</div>
+              <div class="float-card fc-2" aria-hidden="true">Jadwal <strong>13.00</strong></div>
+              <div class="float-card fc-3" aria-hidden="true">Antrean <strong>B-07</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PITA TEKS (scroll velocity) =====================
+         Hiasan: bergerak sendiri, lebih cepat & miring saat halaman di-scroll. -->
+    <div class="velocity" aria-hidden="true">
+      <div class="vel-row" data-vel="1">
+        <div class="vel-track">
+          <span>UI KIT FIGMA</span><i>✦</i><span>SIAP PAKAI</span><i>✦</i><span>REQUEST UI CUSTOM</span><i>✦</i><span>ORDER VIA WHATSAPP</span><i>✦</i>
+        </div>
+      </div>
+      <div class="vel-row vel-outline" data-vel="-1">
+        <div class="vel-track">
+          <span>DEVELOPER</span><i>✦</i><span>FREELANCER</span><i>✦</i><span>STARTUP</span><i>✦</i><span>DUPLICATE &amp; PAKAI</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== 3. PRODUK UNGGULAN ===================== -->
+    <section class="section" id="produk" aria-labelledby="judul-produk">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Produk unggulan</p>
+          <h2 id="judul-produk">ANTRIIN UI Kit — Aplikasi Booking &amp; Antrean</h2>
+          <p>UI kit untuk aplikasi booking barbershop, salon, dan lapangan olahraga: dari pilih layanan, pilih jadwal, sampai nomor antrean dan dashboard admin. Klik gambar untuk memperbesar.</p>
+        </div>
+
+        <div class="featured">
+          <!-- GAMBAR PREVIEW
+               Cara mengganti: simpan gambar asli di assets/img/ (format .webp disarankan),
+               lalu ubah href pada <a>, serta src, width, height, dan alt pada <img>.
+               - Layar HP: rasio 9:19,5 (mis. 360×780 px)
+               - Dashboard: rasio 16:10 (mis. 1280×800 px) -->
+          <div class="gallery reveal">
+            <figure class="shot shot-wide">
+              <a class="shot-link" href="assets/img/antriin-dashboard.svg" data-lightbox>
+                <img src="assets/img/antriin-dashboard.svg" width="1280" height="800" loading="lazy" decoding="async"
+                     alt="Pratinjau dashboard admin ANTRIIN: ringkasan booking, grafik, dan daftar antrean (gambar sementara)">
+                <span class="zoom-ic" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption>Dashboard admin</figcaption>
+            </figure>
+            <figure class="shot">
+              <a class="shot-link" href="assets/img/antriin-layar-1.svg" data-lightbox>
+                <img src="assets/img/antriin-layar-1.svg" width="360" height="780" loading="lazy" decoding="async"
+                     alt="Pratinjau layar pilih layanan berisi daftar layanan (gambar sementara)">
+                <span class="zoom-ic" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption>Pilih layanan</figcaption>
+            </figure>
+            <figure class="shot">
+              <a class="shot-link" href="assets/img/antriin-layar-2.svg" data-lightbox>
+                <img src="assets/img/antriin-layar-2.svg" width="360" height="780" loading="lazy" decoding="async"
+                     alt="Pratinjau layar pilih jadwal dengan kalender dan pilihan jam (gambar sementara)">
+                <span class="zoom-ic" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption>Pilih jadwal</figcaption>
+            </figure>
+            <figure class="shot">
+              <a class="shot-link" href="assets/img/antriin-layar-3.svg" data-lightbox>
+                <img src="assets/img/antriin-layar-3.svg" width="360" height="780" loading="lazy" decoding="async"
+                     alt="Pratinjau layar nomor antrean dengan nomor besar di tengah (gambar sementara)">
+                <span class="zoom-ic" aria-hidden="true">⤢</span>
+              </a>
+              <figcaption>Nomor antrean</figcaption>
+            </figure>
+          </div>
+
+          <div class="card featured-info glow-border reveal">
+            <h3>Isi paket</h3>
+            <!-- SESUAIKAN daftar ini dengan isi file Figma Anda yang sebenarnya. -->
+            <ul class="checklist">
+              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>±15 layar aplikasi HP</li>
+              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>±5 layar dashboard admin</li>
+              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Style guide (warna dan tipografi)</li>
+              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Komponen siap pakai</li>
+              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Format Figma</li>
+            </ul>
+
+            <div class="price-box">
+              <p class="price-label">Harga</p>
+              <!-- HARGA (1 dari 2): ganti "Tanya via WhatsApp" dengan harga, mis. Rp149.000.
+                   Bila berisi angka, harga ini otomatis ikut ke pesan WhatsApp. -->
+              <p class="price" data-price="antriin">Tanya via WhatsApp</p>
+            </div>
+
+            <!-- Tombol order: nomor & isi pesan WhatsApp diatur di script.js (const WHATSAPP).
+                 href di sini hanya cadangan bila JavaScript mati. -->
+            <a class="btn btn-primary btn-block" data-wa="order" data-produk="ANTRIIN UI Kit" data-harga="antriin"
+               href="https://wa.me/6285974626340?text=Halo%20LayarKit%2C%20saya%20mau%20order%20ANTRIIN%20UI%20Kit" target="_blank" rel="noopener">
+              <svg class="wa-ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.2 4.1 4.5 4.6l1.2-1.2 1.8.8-.4 1.6c-3.6.4-7.6-3.4-7.6-7l1.6-.4.8 1.8z" class="fill"/></svg>
+              Order via WhatsApp<span class="visually-hidden"> (membuka WhatsApp)</span>
+            </a>
+            <a class="btn btn-secondary btn-block" href="#demo">Coba demo di mockup HP</a>
+            <p class="note">Order dan pembayaran lewat chat WhatsApp. Link file Figma dikirim setelah pembayaran dikonfirmasi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. KATALOG ===================== -->
+    <section class="section section-alt" id="katalog" aria-labelledby="judul-katalog">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Katalog</p>
+          <h2 id="judul-katalog">Semua UI kit</h2>
+          <p>Produk baru akan ditambahkan bertahap. Belum ada yang cocok? Pilih <strong>UI Custom</strong> dan kirim request.</p>
+        </div>
+
+        <ul class="product-grid" role="list">
+          <li class="card product-card reveal">
+            <a class="card-media" href="#produk" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/katalog-antriin.svg" width="800" height="560" loading="lazy" decoding="async" alt="">
+            </a>
+            <div class="product-body">
+              <span class="badge badge-ready">Tersedia</span>
+              <h3><a class="card-title" href="#produk">ANTRIIN UI Kit</a></h3>
+              <p>Aplikasi booking &amp; antrean untuk barbershop, salon, dan lapangan olahraga.</p>
+              <!-- HARGA (2 dari 2): ganti "Tanya via WhatsApp" dengan harga -->
+              <p class="price price-sm">Tanya via WhatsApp</p>
+              <div class="btn-row">
+                <a class="btn btn-primary" data-wa="order" data-produk="ANTRIIN UI Kit" data-harga="antriin"
+                   href="https://wa.me/6285974626340?text=Halo%20LayarKit%2C%20saya%20mau%20order%20ANTRIIN%20UI%20Kit" target="_blank" rel="noopener">
+                  Order via WhatsApp<span class="visually-hidden"> (membuka WhatsApp)</span>
+                </a>
+                <a class="btn btn-secondary" href="#produk">Lihat detail<span class="visually-hidden"> ANTRIIN UI Kit</span></a>
+              </div>
+            </div>
+          </li>
+
+          <li class="card product-card is-soon reveal">
+            <div class="card-media">
+              <img src="assets/img/katalog-kasir.svg" width="800" height="560" loading="lazy" decoding="async"
+                   alt="Sampul UI Kit Kasir UMKM: ilustrasi layar aplikasi kasir (gambar sementara)">
+            </div>
+            <div class="product-body">
+              <span class="badge">Segera hadir</span>
+              <h3>UI Kit Kasir UMKM</h3>
+              <p>Aplikasi kasir sederhana untuk usaha kecil.</p>
+              <div class="btn-row">
+                <a class="btn btn-secondary" data-wa="kabari" data-produk="UI Kit Kasir UMKM"
+                   href="https://wa.me/6285974626340" target="_blank" rel="noopener">
+                  Kabari saya via WhatsApp<span class="visually-hidden"> saat UI Kit Kasir UMKM rilis</span>
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="card product-card is-soon reveal">
+            <div class="card-media">
+              <img src="assets/img/katalog-laundry.svg" width="800" height="560" loading="lazy" decoding="async"
+                   alt="Sampul UI Kit Laundry: ilustrasi layar aplikasi laundry (gambar sementara)">
+            </div>
+            <div class="product-body">
+              <span class="badge">Segera hadir</span>
+              <h3>UI Kit Laundry</h3>
+              <p>Aplikasi pemesanan dan pelacakan cucian.</p>
+              <div class="btn-row">
+                <a class="btn btn-secondary" data-wa="kabari" data-produk="UI Kit Laundry"
+                   href="https://wa.me/6285974626340" target="_blank" rel="noopener">
+                  Kabari saya via WhatsApp<span class="visually-hidden"> saat UI Kit Laundry rilis</span>
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <li class="card product-card is-custom reveal">
+            <div class="card-media custom-media" aria-hidden="true">
+              <span class="custom-plus">+</span>
+              <span class="custom-label">Desain sesuai kemauanmu</span>
+            </div>
+            <div class="product-body">
+              <span class="badge badge-ready">Request</span>
+              <h3><a class="card-title" href="#request">UI Custom</a></h3>
+              <p>Aplikasi atau website apa pun: kami desainkan UI-nya di Figma sesuai kebutuhanmu.</p>
+              <p class="price price-sm">Harga sesuai kebutuhan</p>
+              <div class="btn-row">
+                <a class="btn btn-primary" href="#request">Isi form request</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== REQUEST UI CUSTOM =====================
+         Form ini TIDAK mengirim data ke server. Saat dikirim, isinya disusun jadi
+         pesan WhatsApp ke nomor di script.js (WHATSAPP.nomor). -->
+    <section class="section" id="request" aria-labelledby="judul-request">
+      <div class="container request-grid">
+        <div class="request-intro reveal">
+          <p class="eyebrow">Request UI</p>
+          <h2 id="judul-request">Request UI sesuai kemauanmu</h2>
+          <p>Belum ada UI kit yang pas? Ceritakan aplikasi atau website yang ingin kamu buat. Kami desainkan tampilannya di Figma, lalu harga dan waktu pengerjaan dibahas lewat WhatsApp sebelum mulai.</p>
+          <ol class="mini-steps">
+            <li><span aria-hidden="true">1</span>Isi form singkat ini.</li>
+            <li><span aria-hidden="true">2</span>Pesan WhatsApp tersusun otomatis, tinggal kirim.</li>
+            <li><span aria-hidden="true">3</span>Kita diskusikan detail, harga, dan jadwal.</li>
+          </ol>
+          <p class="note">Contoh yang bisa di-request: aplikasi kasir, toko online, booking, laundry, company profile, landing page, dashboard admin, atau redesign aplikasi yang sudah ada.</p>
+        </div>
+
+        <form class="card request-form reveal" id="form-request" action="https://wa.me/6285974626340" method="get" target="_blank" novalidate>
+          <div class="field">
+            <label for="rq-nama">Nama <span class="req">(wajib)</span></label>
+            <input id="rq-nama" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label for="rq-jenis">Jenis aplikasi / website</label>
+            <select id="rq-jenis">
+              <option>Aplikasi booking / antrean</option>
+              <option>Aplikasi kasir / POS</option>
+              <option>Toko online</option>
+              <option>Aplikasi laundry</option>
+              <option>Company profile / landing page</option>
+              <option>Dashboard admin</option>
+              <option>Redesign aplikasi yang sudah ada</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+
+          <fieldset class="field">
+            <legend>Platform</legend>
+            <div class="radio-row">
+              <label class="radio"><input type="radio" name="rq-platform" value="Aplikasi HP" checked> Aplikasi HP</label>
+              <label class="radio"><input type="radio" name="rq-platform" value="Website"> Website</label>
+              <label class="radio"><input type="radio" name="rq-platform" value="HP & website"> Keduanya</label>
+            </div>
+          </fieldset>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="rq-layar">Perkiraan jumlah layar</label>
+              <select id="rq-layar">
+                <option>Belum tahu</option>
+                <option>1–5 layar</option>
+                <option>6–10 layar</option>
+                <option>11–20 layar</option>
+                <option>Lebih dari 20 layar</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rq-deadline">Kapan dibutuhkan?</label>
+              <select id="rq-deadline">
+                <option>Fleksibel</option>
+                <option>Dalam 1 bulan</option>
+                <option>Dalam 2 minggu</option>
+                <option>Secepatnya</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="rq-gaya">Gaya / warna yang diinginkan <span class="opt">(opsional)</span></label>
+            <input id="rq-gaya" type="text" placeholder="mis. simpel, warna biru, mirip aplikasi X">
+          </div>
+
+          <div class="field">
+            <label for="rq-budget">Perkiraan budget <span class="opt">(opsional)</span></label>
+            <input id="rq-budget" type="text" placeholder="mis. Rp500.000">
+          </div>
+
+          <div class="field">
+            <label for="rq-detail">Ceritakan kebutuhanmu <span class="req">(wajib)</span></label>
+            <!-- name="text" agar tetap terkirim ke WhatsApp walau JavaScript mati -->
+            <textarea id="rq-detail" name="text" rows="5" required placeholder="mis. Aplikasi pemesanan katering: menu, keranjang, checkout, status pesanan, dan halaman admin."></textarea>
+          </div>
+
+          <div class="field">
+            <label for="rq-ref">Link referensi <span class="opt">(opsional)</span></label>
+            <input id="rq-ref" type="url" inputmode="url" placeholder="https://">
+          </div>
+
+          <p class="form-error" id="rq-error" role="alert" hidden></p>
+
+          <button class="btn btn-primary btn-block" type="submit">
+            <svg class="wa-ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.2 4.1 4.5 4.6l1.2-1.2 1.8.8-.4 1.6c-3.6.4-7.6-3.4-7.6-7l1.6-.4.8 1.8z" class="fill"/></svg>
+            Kirim request via WhatsApp
+          </button>
+          <p class="note">Isi form tidak disimpan di website ini; hanya disusun menjadi pesan WhatsApp ke 0859-7462-6340.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== 5. CARA BELI ===================== -->
+    <section class="section" id="cara-beli" aria-labelledby="judul-cara-beli">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Cara beli</p>
+          <h2 id="judul-cara-beli">Tiga langkah, langsung bisa dipakai</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="card step reveal">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M14 17h6M17 14v6"/></svg>
+            </span>
+            <p class="step-num">Langkah 1</p>
+            <h3>Pilih produk</h3>
+            <p>Lihat katalog, pilih UI kit yang kamu butuhkan, lalu klik <strong>Order via WhatsApp</strong>.</p>
+            <a class="step-link" href="#katalog">Buka katalog <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="card step reveal">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>
+            </span>
+            <p class="step-num">Langkah 2</p>
+            <h3>Kirim pesan &amp; bayar</h3>
+            <p>Pesan order sudah terisi otomatis, tinggal kirim. Kami balas dengan detail pembayaran di chat.</p>
+            <a class="step-link" data-wa="order" data-produk="ANTRIIN UI Kit" data-harga="antriin" href="https://wa.me/6285974626340" target="_blank" rel="noopener">Chat WhatsApp <span aria-hidden="true">→</span></a>
+          </li>
+          <li class="card step reveal">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></svg>
+            </span>
+            <p class="step-num">Langkah 3</p>
+            <h3>Terima link Figma, klik “Duplicate”</h3>
+            <p>Setelah pembayaran dikonfirmasi, link file Figma dikirim lewat WhatsApp. Buka link itu, lalu klik <strong>Duplicate</strong>.</p>
+            <a class="step-link" href="#faq-terima">Cara menerima file <span aria-hidden="true">→</span></a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 6. LISENSI ===================== -->
+    <section class="section section-alt" id="lisensi" aria-labelledby="judul-lisensi">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Lisensi</p>
+          <h2 id="judul-lisensi">Lisensi singkat</h2>
+        </div>
+        <div class="license reveal">
+          <div class="card license-col">
+            <h3><svg class="icon-ok" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Boleh</h3>
+            <ul>
+              <li>Dipakai untuk proyek pribadi.</li>
+              <li>Dipakai untuk proyek klien, termasuk proyek berbayar.</li>
+              <li>Diubah warna, teks, dan komponennya sesuai kebutuhan proyek.</li>
+            </ul>
+          </div>
+          <div class="card license-col">
+            <h3><svg class="icon-no" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg>Tidak boleh</h3>
+            <ul>
+              <li>Menjual ulang file ini sebagai UI kit atau template.</li>
+              <li>Membagikan ulang file ini (gratis maupun berbayar) sebagai UI kit.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. FAQ ===================== -->
+    <section class="section" id="faq" aria-labelledby="judul-faq">
+      <div class="container container-narrow">
+        <div class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="judul-faq">Pertanyaan yang sering diajukan</h2>
+        </div>
+
+        <div class="faq reveal">
+          <details>
+            <summary>Apakah saya butuh akun Figma berbayar?</summary>
+            <div class="faq-body">
+              <p>Untuk membuka dan menduplikat file, umumnya cukup akun Figma gratis. Batasan paket gratis Figma bisa berubah sewaktu-waktu, jadi cek juga halaman harga resmi Figma. Ada pertanyaan soal file? Tanyakan dulu lewat WhatsApp sebelum order.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Bagaimana cara order dan membayar?</summary>
+            <div class="faq-body">
+              <p>Klik <strong>Order via WhatsApp</strong>, kirim pesan yang sudah terisi, lalu kami balas dengan detail pembayaran. Nomor WhatsApp kami: <a data-wa="tanya" href="https://wa.me/6285974626340" target="_blank" rel="noopener">0859-7462-6340</a>.</p>
+            </div>
+          </details>
+          <details id="faq-terima">
+            <summary>Bagaimana cara menerima file?</summary>
+            <div class="faq-body">
+              <p>Setelah pembayaran dikonfirmasi, link file Figma dikirim ke chat WhatsApp kamu. Buka link itu, masuk ke akun Figma, lalu klik <strong>Duplicate</strong>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Boleh dipakai untuk tugas kuliah atau proyek klien?</summary>
+            <div class="faq-body">
+              <p>Boleh. UI kit ini boleh dipakai untuk proyek pribadi (termasuk tugas) dan proyek klien. Yang tidak boleh: menjual ulang atau membagikan ulang file ini sebagai UI kit.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Bisa request UI sesuai kebutuhan sendiri?</summary>
+            <div class="faq-body">
+              <p>Bisa. Isi <a href="#request">form Request UI</a>, pesannya akan terkirim ke WhatsApp kami. Harga dan waktu pengerjaan dibahas dulu sebelum mulai, jadi tidak ada biaya sebelum kamu setuju.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Apakah bisa refund?</summary>
+            <div class="faq-body">
+              <!-- SESUAIKAN dengan kebijakan Anda. -->
+              <p>Karena produk berupa file digital yang bisa langsung disalin, tanyakan dulu semua hal yang ingin kamu pastikan lewat WhatsApp sebelum membayar. Ketentuan refund dijelaskan saat order.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 8. FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo logo-footer">
+          <img class="logo-img" src="assets/logo.svg" width="150" height="39" alt="LayarKit">
+        </p>
+        <p class="footer-tag">UI kit Figma siap pakai &amp; desain UI custom.</p>
+      </div>
+      <!-- Kontak. Instagram/TikTok/email baru tampil setelah diisi di script.js (const LINKS). -->
+      <ul class="contact" aria-label="Kontak">
+        <li><a data-wa="tanya" href="https://wa.me/6285974626340" target="_blank" rel="noopener">WhatsApp 0859-7462-6340<span class="visually-hidden"> (membuka WhatsApp)</span></a></li>
+        <li><a href="#request">Request UI</a></li>
+        <li hidden><a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (membuka tab baru)</span></a></li>
+        <li hidden><a data-link="tiktok" href="#" target="_blank" rel="noopener">TikTok<span class="visually-hidden"> (membuka tab baru)</span></a></li>
+        <li hidden><a data-link="email" href="#">Email: <span data-email-text></span></a></li>
+      </ul>
+      <p class="copyright">© 2026 LayarKit</p>
+    </div>
+  </footer>
+
+  <!-- Tombol WhatsApp melayang -->
+  <a class="wa-float" data-wa="tanya" href="https://wa.me/6285974626340" target="_blank" rel="noopener">
+    <svg class="wa-ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.2 4.1 4.5 4.6l1.2-1.2 1.8.8-.4 1.6c-3.6.4-7.6-3.4-7.6-7l1.6-.4.8 1.8z" class="fill"/></svg>
+    <span class="wa-float-text">Order via WhatsApp</span>
+  </a>
+
+  <!-- Jendela perbesar gambar (dipakai script.js) -->
+  <dialog class="lightbox" aria-label="Pratinjau gambar">
+    <figure>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </figure>
+    <div class="lightbox-bar">
+      <button class="btn btn-secondary" type="button" data-lb="prev">‹ Sebelumnya</button>
+      <button class="btn btn-secondary" type="button" data-lb="next">Berikutnya ›</button>
+      <button class="btn btn-primary" type="button" data-lb="close">Tutup</button>
+    </div>
+  </dialog>
+
+  <!-- Pesan singkat (mis. saat nomor WhatsApp belum diisi) -->
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
